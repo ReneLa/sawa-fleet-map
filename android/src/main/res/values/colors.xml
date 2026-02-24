@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Floating Action Button Colors -->
+    <color name="fab_background">#FFFFFF</color>
+    <color name="fab_icon">#424242</color>
+    <color name="fab_main_background">#2196F3</color>
+    <color name="fab_main_icon">#FFFFFF</color>
+    
+    <!-- Map Control Colors -->
+    <color name="map_control_background">#FFFFFF</color>
+    <color name="map_control_shadow">#E0E0E0</color>
+</resources>

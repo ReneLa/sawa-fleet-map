@@ -1,0 +1,1 @@
+{"version":3,"file":"SawaFleetMapModule.d.ts","sourceRoot":"","sources":["../src/SawaFleetMapModule.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,wBAAwB,EAAE,MAAM,sBAAsB,CAAC;AAEhE,MAAM,WAAW,2BAA2B;IAC1C,SAAS,IAAI,MAAM,CAAC;IACpB,WAAW,EAAE,CACX,SAAS,EAAE,MAAM,wBAAwB,EACzC,QAAQ,EAAE,GAAG,KACV,GAAG,CAAC;CACV;;AAED,wBAAgF"}

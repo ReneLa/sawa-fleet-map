@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Map Type Switcher Button (top) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_map_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:src="@drawable/ic_layers"
+        android:visibility="visible"
+        android:alpha="1"
+        app:backgroundTint="@android:color/white"
+        app:fabSize="mini"
+        app:tint="#222222"
+        app:elevation="0dp" />
+
+    <!-- Zoom In Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_zoom_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fab_map_type"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/ic_zoom_in"
+        android:visibility="visible"
+        android:alpha="1"
+        app:backgroundTint="@android:color/white"
+        app:fabSize="mini"
+        app:tint="#222222"
+        app:elevation="0dp" />
+
+    <!-- Center Location Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fab_zoom_in"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/ic_my_location"
+        android:visibility="visible"
+        android:alpha="1"
+        app:backgroundTint="@android:color/white"
+        app:fabSize="mini"
+        app:tint="#222222"
+        app:elevation="0dp" />
+
+    <!-- Zoom Out Button (bottom) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_zoom_out"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/fab_location"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/ic_zoom_out"
+        android:visibility="visible"
+        android:alpha="1"
+        app:backgroundTint="@android:color/white"
+        app:fabSize="mini"
+        app:tint="#222222"
+        app:elevation="0dp" />
+
+
+</RelativeLayout>

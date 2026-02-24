@@ -1,0 +1,50 @@
+{
+  "name": "sawa-fleet-map",
+  "version": "0.2.0",
+  "description": "Sawa Telematics Fleet Map Clustering ",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "expo-module build",
+    "build:plugin": "tsc --project plugin/tsconfig.json --watch",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "test": "expo-module test",
+    "prepare": "expo-module prepare",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module",
+    "open:ios": "xed example/ios",
+    "open:android": "open -a \"Android Studio\" example/android",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "sawa-fleet-map",
+    "SawaFleetMap"
+  ],
+  "repository": "https://github.com/ReneLa/sawa-fleet-map.git",
+  "bugs": {
+    "url": "https://github.com/ReneLa/sawa-fleet-map.git/issues"
+  },
+  "author": "Rene La <renela79@gmail.com> (ReneLa)",
+  "license": "MIT",
+  "homepage": "https://github.com/ReneLa/sawa-fleet-map.git#readme",
+  "dependencies": {
+    "react": "*",
+    "expo": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "~19.0.0",
+    "expo": "^51.0.39",
+    "expo-module-scripts": "^5.0.8",
+    "react-native": "^0.84.0"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
